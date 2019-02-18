@@ -7,3 +7,8 @@ The first by-hand DOM-editing hack:
 Testing the horizontal width calculation:
 
 ![recorded](https://user-images.githubusercontent.com/5423266/52969456-73034200-337e-11e9-8373-200a9fa4d873.gif)
+
+Horizontal resize working!
+
+![recorded](https://user-images.githubusercontent.com/5423266/52970922-8cf35380-3383-11e9-9b6f-0fb1b2308737.gif)
+
