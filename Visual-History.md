@@ -12,3 +12,6 @@ Horizontal resize working!
 
 ![recorded](https://user-images.githubusercontent.com/5423266/52970922-8cf35380-3383-11e9-9b6f-0fb1b2308737.gif)
 
+First hack of overview visual mode:
+
+![recorded](https://user-images.githubusercontent.com/5423266/52971827-e4df8980-3386-11e9-8d51-6bd453b80861.gif)
