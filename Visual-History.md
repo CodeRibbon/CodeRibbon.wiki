@@ -15,3 +15,7 @@ Horizontal resize working!
 First hack of overview visual mode:
 
 ![recorded](https://user-images.githubusercontent.com/5423266/52971827-e4df8980-3386-11e9-8d51-6bd453b80861.gif)
+
+Swapping patch items is working:
+
+![GIFrecord_2019-03-17_012006](https://user-images.githubusercontent.com/5423266/54485680-1f87f500-4853-11e9-89d0-a9cc4fcab4c9.gif)
