@@ -4,6 +4,10 @@
 
 ![out](https://user-images.githubusercontent.com/5423266/108158020-0aa4e380-70b2-11eb-825c-d5286f88e2b5.gif)
 
+## Toggle overview mode via shortcut or clicking the button
+
+![output](https://user-images.githubusercontent.com/5423266/108159222-8bfd7580-70b4-11eb-88f6-acd10847982a.gif)
+
 # Ribbon Control
 
 ## Create and delete patch columns anywhere
