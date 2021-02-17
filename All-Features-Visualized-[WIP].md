@@ -13,3 +13,8 @@
 ## Drag files from the tree onto patches to open them
 
 ![output](https://user-images.githubusercontent.com/5423266/108158531-1c3abb00-70b3-11eb-9881-7fc16a63d0d1.gif)
+
+## Swap patches by dragging one on top of the other
+
+![output](https://user-images.githubusercontent.com/5423266/108158790-b26ee100-70b3-11eb-84f4-8fac1b4dc438.gif)
+
