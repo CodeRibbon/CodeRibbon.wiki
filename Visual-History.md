@@ -19,3 +19,7 @@ First hack of overview visual mode:
 Swapping patch items is working:
 
 ![GIFrecord_2019-03-17_012006](https://user-images.githubusercontent.com/5423266/54485680-1f87f500-4853-11e9-89d0-a9cc4fcab4c9.gif)
+
+New methods to replace Atom's pane splitting:
+
+![output](https://user-images.githubusercontent.com/5423266/108956426-a9df5300-763d-11eb-91b8-410c7888d742.gif)
