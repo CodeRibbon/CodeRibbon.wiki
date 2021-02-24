@@ -22,3 +22,6 @@
 
 ![output](https://user-images.githubusercontent.com/5423266/108158790-b26ee100-70b3-11eb-84f4-8fac1b4dc438.gif)
 
+## Go from two stacked patches to side-by-side
+
+![output](https://user-images.githubusercontent.com/5423266/108956964-997ba800-763e-11eb-929d-0075aa26bce7.gif)
