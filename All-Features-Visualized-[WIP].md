@@ -25,3 +25,7 @@
 ## Go from two stacked patches to side-by-side
 
 ![output](https://user-images.githubusercontent.com/5423266/108956964-997ba800-763e-11eb-929d-0075aa26bce7.gif)
+
+## And in reverse: stack patches back together
+
+![output](https://user-images.githubusercontent.com/5423266/108957314-43f3cb00-763f-11eb-96e1-be1178dc15d9.gif)
