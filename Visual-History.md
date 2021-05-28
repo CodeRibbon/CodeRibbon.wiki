@@ -23,3 +23,8 @@ Swapping patch items is working:
 New methods to replace Atom's pane splitting:
 
 ![output](https://user-images.githubusercontent.com/5423266/108956426-a9df5300-763d-11eb-91b8-410c7888d742.gif)
+
+The old 'focus mode' was brought back as patch zooming:
+
+![crzoom](https://user-images.githubusercontent.com/5423266/120024452-3989fa00-bfbd-11eb-89e0-68842b7fd33c.gif)
+
